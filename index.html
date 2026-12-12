@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>凛の防犯シミュレーション デモ版</title>
+<title>凛の防犯シミュレーション</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -327,7 +327,7 @@
       <!-- TITLE / SCENARIO SELECT -->
       <section class="screen active" id="screen-title">
         <div class="hero">
-          <div class="kicker">防犯シミュレーション ・ デモ版</div>
+          <div class="kicker">防犯シミュレーション</div>
           <h2>凛の防犯<br>シミュレーション</h2>
           <p>体験しながら学べる、2つのシナリオ。<br>気になる方から選んでください。<br>どちらも全6ステップ・100点満点です。</p>
           <div class="ai-badge">🤖 碧井 凛はAIキャラクターです ／ 内容は警察庁の注意喚起に基づきます</div>
@@ -362,7 +362,7 @@
       <!-- SCENARIO INTRO -->
       <section class="screen" id="screen-intro">
         <div class="hero">
-          <div class="kicker" id="introKicker">防犯シミュレーション ・ デモ版</div>
+          <div class="kicker" id="introKicker">防犯シミュレーション</div>
           <h2 id="introTitle"></h2>
           <p id="introDesc"></p>
           <div class="ai-badge">🤖 碧井 凛はAIキャラクターです ／ 内容は警察庁の注意喚起に基づきます</div>
@@ -452,7 +452,7 @@
 
     <aside class="side">
       <h2>「自分は大丈夫」が、<br>いちばん危ない。</h2>
-      <p>ニセ警察詐欺は、警察官を名乗って不安をあおり、考える時間を与えずに送金へ誘導する手口です。闇バイト勧誘は、仕事内容の分からない高額募集から始まり、個人情報を握られて犯罪への加担を迫られる手口です。このデモでは、ゲームの中で安全に“間違える”ことで、本番で間違えない力を身につけます。</p>
+      <p>ニセ警察詐欺は、警察官を名乗って不安をあおり、考える時間を与えずに送金へ誘導する手口です。闇バイト勧誘は、仕事内容の分からない高額募集から始まり、個人情報を握られて犯罪への加担を迫られる手口です。このシミュレーションでは、ゲームの中で安全に“間違える”ことで、本番で間違えない力を身につけます。</p>
       <ul>
         <li>警察が電話で送金を求めることはありません</li>
         <li>逮捕状などの捜査書類の画像を、SNSで送ったり郵送したりすることはありません</li>
@@ -721,7 +721,7 @@ const scenarios = {
   police: {
     steps: policeSteps,
     opponentLabel: "相手（ニセ警察官）",
-    introKicker: "防犯シミュレーション ・ デモ版",
+    introKicker: "防犯シミュレーション",
     introTitle: "凛の防犯<br>シミュレーション<br><em>〜ニセ警察詐欺編〜</em>",
     introDesc: "突然かかってきた「警察」を名乗る電話。<br>あなたは冷静に対応できますか？<br>全6ステップの選択で、防犯力を試そう。",
     introNoteHtml: 'これは防犯学習用のフィクションです。実在の人物・団体とは関係ありません。<br>個別の相談はできません。不審な電話は警察相談専用電話 <strong>#9110</strong> へ。',
@@ -746,7 +746,7 @@ const scenarios = {
   yami: {
     steps: yamiSteps,
     opponentLabel: "相手（勧誘者）",
-    introKicker: "防犯シミュレーション ・ デモ版",
+    introKicker: "防犯シミュレーション",
     introTitle: "凛の防犯<br>シミュレーション<br><em>〜闇バイト勧誘編〜</em>",
     introDesc: "SNSで見かけた「日給5万円」の募集。<br>応募してしまっても、動く前なら引き返せる。<br>全6ステップの選択で、その判断を体験しよう。",
     introNoteHtml: 'これは防犯学習用のフィクションです。実在の人物・団体とは関係ありません。<br>個別の相談はできません。応募してしまったら警察相談専用電話 <strong>#9110</strong> へ。',
