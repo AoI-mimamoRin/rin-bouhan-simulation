@@ -10,7 +10,7 @@
 
 ## 公開URL
 
-https://muse.ai/s/lin-nojian-shou-risimiyuresiyon-demo-qxt6xt4brxo24xu/2WIrOVfNDz2HiQXWPuk_r75vOSKdVBu2V7BoGPNIOYQ
+https://aoi-mimamorin.github.io/rin-bouhan-simulation/
 
 ## 運用メモ
 
